@@ -48,3 +48,9 @@ OPAM creates "switch" named default and through processing `opam env` results yo
 ## Can I run opam env processing for each new powershell instance automatically?
 
 You can add OPAM-specific commands in [Powershell Profile](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-7.5&viewFallbackFrom=powershell-7.2#the-profile-files) and they will be executed every time you start your powershell. Neat!
+
+## Don't forget to customize font and theme for Windows Terimnal
+
+While direct powershell has poor font rendering Windows Terminal allows customizing font and font size and you can change theme from Dark to Light and etc.
+
+Make it look pleasant as you will probably spend some time looking at command results in terminal/powershell.
