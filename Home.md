@@ -1,1 +1,1 @@
-[Welcome](Welcome to the raylib-ocaml-mingw-playground wiki!)
+[Welcome](Welcome-to-the-playground!)
