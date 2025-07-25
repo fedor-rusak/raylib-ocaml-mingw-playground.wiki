@@ -26,3 +26,9 @@ Of course a desktop GUI-oriented application written in compiled language.
 And how to make it more spicy? Embed another language into program written in first chosen language.
 
 But I still have some sanity so GUI part will not be written from scratch and is provided by [Raylib](https://www.raylib.com/).
+
+# Commentaries on other topics
+
+I plan to have some logs about decisions made and difficulties found during my coding experiments.
+
+You can check them in dedicated [section](Commentary).
