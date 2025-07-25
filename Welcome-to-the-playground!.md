@@ -17,7 +17,7 @@ These are _NOT_ priorities:
 
 ## Complex idea with _small_ codebase
 
-TLDR; C program with embedded OCaml and all this works on Windows 10.
+TL;DR C program with embedded OCaml and all this works on Windows 10.
 
 What can be a polar opposite to server-based business driven application written in interpreted language?
 
