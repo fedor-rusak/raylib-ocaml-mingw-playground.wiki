@@ -31,4 +31,4 @@ But I still have some sanity so GUI part will not be written from scratch and is
 
 I plan to have some logs about decisions made and difficulties found during my coding experiments.
 
-You can check them in dedicated [section](Commentary).
+Look for pages with names that start with _Commentary_.
